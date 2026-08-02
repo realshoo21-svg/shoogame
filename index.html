@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#060816" />
+    <meta name="description" content="Shoo City Legends is a premium AAA open-world car racing experience with luxury vehicles, custom upgrades, and immersive city driving." />
+    <title>Shoo City Legends</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" type="image/jpeg" href="assets/images/logo.png.jpeg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora"></div>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#home">
+          <img src="assets/images/logo.png.jpeg" alt="Shoo City Legends logo" />
+          <span>Shoo City Legends</span>
+        </a>
+        <nav class="topnav" aria-label="Primary navigation">
+          <a href="#showroom">Showroom</a>
+          <a href="#garage">Garage</a>
+          <a href="#customization">Customization</a>
+          <a href="#play-view">Play</a>
+          <a href="#settings">Settings</a>
+        </nav>
+        <button class="ghost-btn launch-btn">Launch Race</button>
+      </header>
+
+      <main id="home">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Premium AAA Open-World Racing</p>
+            <h1>Shoo City Legends</h1>
+            <p class="hero-text">
+              Cruise through sunlit coastlines, neon highways, mountain passes, and storm-soaked districts in a luxury supercar empire built for speed, style, and prestige.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-btn" href="#play-view">Play Now</a>
+              <a class="secondary-btn" href="#showroom">Explore Vehicles</a>
+            </div>
+            <div class="hero-stats">
+              <article>
+                <strong>24</strong>
+                <span>Racing Events</span>
+              </article>
+              <article>
+                <strong>12</strong>
+                <span>Daily Challenges</span>
+              </article>
+              <article>
+                <strong>8</strong>
+                <span>Dynamic Weather States</span>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <img src="assets/images/hypercar_coastal_storm.webp" alt="Luxury hypercar on a stormy coastal road" />
+            <div class="hero-panel">
+              <p>Featured Ride</p>
+              <h3>Vanta V10 Hyper</h3>
+              <div class="hero-panel-meta">
+                <span>Top Speed 410 km/h</span>
+                <span>Nitro 98%</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="menu-shell" aria-label="Main menu">
+          <button class="menu-card active" data-target="play-view">Play</button>
+          <button class="menu-card" data-target="showroom">Vehicles</button>
+          <button class="menu-card" data-target="garage">Garage</button>
+          <button class="menu-card" data-target="customization">Customization</button>
+          <button class="menu-card" data-target="showroom">Races</button>
+          <button class="menu-card" data-target="showroom">Challenges</button>
+          <button class="menu-card" data-target="showroom">Rewards</button>
+          <button class="menu-card" data-target="showroom">Leaderboard</button>
+          <button class="menu-card" data-target="settings">Settings</button>
+        </section>
+
+        <section class="world-panel">
+          <div class="panel-head">
+            <p class="eyebrow">World & Atmosphere</p>
+            <h2>Modern city, ocean roads, mountain passes, and luxury districts.</h2>
+          </div>
+          <div class="world-grid">
+            <article class="world-card">
+              <img src="assets/images/ocean-sunset-road.jpg.jpeg" alt="Ocean road at sunset" />
+              <h3>Ocean & Beach Roads</h3>
+            </article>
+            <article class="world-card">
+              <img src="assets/images/day-weather.jpg.webp" alt="Sunny city boulevard" />
+              <h3>Luxury Districts</h3>
+            </article>
+            <article class="world-card">
+              <img src="assets/images/desert-road.jpg.jpeg" alt="Desert raceway" />
+              <h3>Desert Highways</h3>
+            </article>
+            <article class="world-card">
+              <img src="assets/images/night-weather.jpg.webp" alt="Night city skyline" />
+              <h3>Midnight Skyline</h3>
+            </article>
+          </div>
+        </section>
+
+        <section class="showroom" id="showroom">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Showroom</p>
+              <h2>Curated collection of elite machines.</h2>
+            </div>
+            <a class="secondary-btn" href="#customization">Upgrade & Customize</a>
+          </div>
+
+          <div class="showroom-grid">
+            <article class="vehicle-card active">
+              <img src="assets/images/vehicle-showcase.jpg.webp" alt="A modern luxury racing car" />
+              <div class="vehicle-copy">
+                <div class="vehicle-topline">
+                  <div>
+                    <h3>Vanta V10 Hyper</h3>
+                    <p>Nova Motors</p>
+                  </div>
+                  <span class="price">$1.8M</span>
+                </div>
+                <ul class="spec-list">
+                  <li><span>Top Speed</span><strong>410 km/h</strong></li>
+                  <li><span>Acceleration</span><strong>2.7s</strong></li>
+                  <li><span>Handling</span><strong>9.7/10</strong></li>
+                  <li><span>Nitro</span><strong>Ultra</strong></li>
+                </ul>
+                <div class="vehicle-actions">
+                  <button>Select</button>
+                  <button>Buy</button>
+                  <button>Test Drive</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="vehicle-card">
+              <img src="assets/images/yellow_lamborghini_rainy_highway.webp" alt="Yellow supercar on a rainy highway" />
+              <div class="vehicle-copy">
+                <div class="vehicle-topline">
+                  <div>
+                    <h3>Stormline GT</h3>
+                    <p>Velora</p>
+                  </div>
+                  <span class="price">$1.2M</span>
+                </div>
+                <ul class="spec-list">
+                  <li><span>Top Speed</span><strong>390 km/h</strong></li>
+                  <li><span>Acceleration</span><strong>3.1s</strong></li>
+                  <li><span>Handling</span><strong>9.2/10</strong></li>
+                  <li><span>Nitro</span><strong>Boost</strong></li>
+                </ul>
+                <div class="vehicle-actions">
+                  <button>Select</button>
+                  <button>Buy</button>
+                  <button>Compare</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="vehicle-card">
+              <img src="assets/images/Car Selection  Showroom Interface Background.jpg.jpeg" alt="Luxury car showroom interface" />
+              <div class="vehicle-copy">
+                <div class="vehicle-topline">
+                  <div>
+                    <h3>Aurelia R8</h3>
+                    <p>Monarch</p>
+                  </div>
+                  <span class="price">$950K</span>
+                </div>
+                <ul class="spec-list">
+                  <li><span>Top Speed</span><strong>372 km/h</strong></li>
+                  <li><span>Acceleration</span><strong>3.4s</strong></li>
+                  <li><span>Handling</span><strong>8.9/10</strong></li>
+                  <li><span>Nitro</span><strong>Balanced</strong></li>
+                </ul>
+                <div class="vehicle-actions">
+                  <button>Select</button>
+                  <button>Upgrade</button>
+                  <button>Customize</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="garage" id="garage">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Garage & Upgrades</p>
+              <h2>Upgrade power, durability, and visual dominance.</h2>
+            </div>
+          </div>
+          <div class="garage-layout">
+            <article class="garage-card large-card">
+              <h3>Performance</h3>
+              <div class="meter-group">
+                <div class="meter"><label>Engine</label><span>92%</span></div>
+                <div class="meter"><label>Drivetrain</label><span>88%</span></div>
+                <div class="meter"><label>Durability</label><span>84%</span></div>
+              </div>
+            </article>
+            <article class="garage-card">
+              <h3>Upgrade Queue</h3>
+              <ul class="upgrade-list">
+                <li><span>Carbon Intake</span><strong>+$18K</strong></li>
+                <li><span>Adaptive Suspension</span><strong>+$24K</strong></li>
+                <li><span>Neon Matrix</span><strong>+$11K</strong></li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="customization" id="customization">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Customization</p>
+              <h2>Shape your legend with paint, trim, vinyls, and aero.</h2>
+            </div>
+          </div>
+
+          <div class="customization-board">
+            <div class="swatch-panel">
+              <h3>Paint</h3>
+              <div class="swatches" data-group="paint">
+                <button class="swatch active" data-color="#ff4f6d" style="--swatch:#ff4f6d"></button>
+                <button class="swatch" data-color="#14f7d2" style="--swatch:#14f7d2"></button>
+                <button class="swatch" data-color="#8b6cff" style="--swatch:#8b6cff"></button>
+                <button class="swatch" data-color="#ffb347" style="--swatch:#ffb347"></button>
+              </div>
+              <h3>Neon</h3>
+              <div class="swatches" data-group="neon">
+                <button class="swatch active" data-color="#00c2ff" style="--swatch:#00c2ff"></button>
+                <button class="swatch" data-color="#ff29a6" style="--swatch:#ff29a6"></button>
+                <button class="swatch" data-color="#7dff5b" style="--swatch:#7dff5b"></button>
+              </div>
+            </div>
+            <div class="preview-card">
+              <img src="assets/images/vehicle-showcase.jpg.webp" alt="Vehicle preview" />
+              <div class="preview-overlay">
+                <h3>Signature Build</h3>
+                <p>Paint Sync • Neon Drift • Carbon Rims</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="drive-view" id="play-view">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Drive Experience</p>
+              <h2>Immersive racing HUD and dynamic weather systems.</h2>
+            </div>
+            <div class="weather-switcher" aria-label="Time and weather controls">
+              <button class="toggle active" data-weather="sun">Sun</button>
+              <button class="toggle" data-weather="rain">Rain</button>
+              <button class="toggle" data-weather="fog">Fog</button>
+              <button class="toggle" data-weather="storm">Storm</button>
+            </div>
+          </div>
+
+          <div class="simulator-shell">
+            <div class="simulator-scene" data-weather="sun">
+              <div class="sky-layer"></div>
+              <div class="road"></div>
+              <div class="car-silhouette"></div>
+              <div class="weather-layer"></div>
+            </div>
+            <div class="hud-card">
+              <div class="hud-top">
+                <div class="hud-pill">Mini Map</div>
+                <div class="hud-pill">GPS: Harbor Loop</div>
+                <div class="hud-pill">Coins 12.4K</div>
+              </div>
+              <div class="hud-metrics">
+                <div>
+                  <span>Speed</span>
+                  <strong>248 km/h</strong>
+                </div>
+                <div>
+                  <span>Gear</span>
+                  <strong>5</strong>
+                </div>
+                <div>
+                  <span>Health</span>
+                  <strong>92%</strong>
+                </div>
+                <div>
+                  <span>Nitro</span>
+                  <strong>68%</strong>
+                </div>
+              </div>
+              <div class="hud-controls">
+                <span>Steering</span>
+                <span>Brake</span>
+                <span>Handbrake</span>
+                <span>Nitro</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings" id="settings">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Settings</p>
+              <h2>Dial in the perfect performance and audio profile.</h2>
+            </div>
+          </div>
+          <div class="settings-grid">
+            <article class="settings-card">
+              <h3>Graphics</h3>
+              <div class="chip-stack">
+                <button class="chip active">Ultra</button>
+                <button class="chip">High</button>
+                <button class="chip">Balanced</button>
+              </div>
+            </article>
+            <article class="settings-card">
+              <h3>FPS</h3>
+              <div class="chip-stack">
+                <button class="chip active">120 FPS</button>
+                <button class="chip">60 FPS</button>
+              </div>
+            </article>
+            <article class="settings-card">
+              <h3>Sound</h3>
+              <div class="chip-stack">
+                <button class="chip active">Studio</button>
+                <button class="chip">Immersive</button>
+              </div>
+            </article>
+            <article class="settings-card">
+              <h3>Controls</h3>
+              <div class="chip-stack">
+                <button class="chip active">Gamepad</button>
+                <button class="chip">Keyboard</button>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer>❤️ Developed With Love By Shoo ❤️</footer>
+    </div>
+
+    <div class="loading-screen" aria-hidden="true">
+      <div class="loading-card">
+        <p>Loading Shoo City</p>
+        <div class="progress-bar"><span></span></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
